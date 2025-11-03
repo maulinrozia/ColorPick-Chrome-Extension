@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Color Picker</title>
+    <link rel="stylesheet" href="popup.css">
+ <script>
+      const iframe = document.getElementById('my-iframe');
+      const iframeDoc = iframe.contentDocument || iframe.contentWindow.document;
+
+      // Wait for the iframe to load
+      iframe.addEventListener('load', () => {
+        // Remove all h1.heading elements
+        const h1Headings = iframeDoc.querySelectorAll('h1.heading');
+        h1Headings.forEach((heading) => {
+          heading.remove();
+        });
+
+        // Remove all p.info elements
+        const pInfos = iframeDoc.querySelectorAll('p.info');
+        pInfos.forEach((info) => {
+          info.remove();
+        });
+      });
+    </script>
+<style>
+h1.heading, p.info {
+    display: none;
+}
+body, iframe {
+    height: 580px !important;
+}
+.palette {
+    display: none !important;
+}
+</style>  
+</head>
+  <body>
+
+   <!-- <div id="color-picker"></div>
+    <div id="color-info"></div>
+    <script src="popup.js"></script> -->
+<iframe src="https://photokit.com/colors/app/eyedropper/" width:"200px" height:"800px"></iframe>
+  </body>
+</html>

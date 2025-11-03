@@ -1,0 +1,17 @@
+#color-picker {
+  width: 100px;
+  height: 100px;
+  border: 1px solid black;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+#color-info {
+  margin-top: 20px;
+  text-align: center;
+}
+h1.heading, p.info {
+    display: none;
+}
